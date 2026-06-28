@@ -1,0 +1,19 @@
+[project]
+name = "data-profiler-cli"
+version = "0.1.0"
+description = "Four-phase CSV profiling: structural overview, column profiling, quality assessment, schema documentation. Point it at a CSV, get a report."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "agenticjennifer" }]
+dependencies = ["pandas>=2.0"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+data-profiler = "cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"

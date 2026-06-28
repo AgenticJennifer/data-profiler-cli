@@ -1,0 +1,11 @@
+id,name,age,signup_date,score,country,notes
+1,Alice,29,2024-01-15,85.5,US,
+2,Bob,34,2024-02-20,9999,US,N/A
+3,Carla,-1,2024-03-11,72.3,CA,looks fine
+4,David,41,2024-01-30,91.0,US,
+5,Eve,38,2024-04-02,68.9,UK,unknown
+6,Frank,29,2024-02-14,9999,CA,
+7,Grace,52,2024-05-19,77.2,US,n/a
+8,Heidi,45,2024-03-22,82.1,UK,
+9,Ivan,33,2024-04-30,95.6,US,tbd
+10,Judy,29,2024-01-15,85.5,US,
